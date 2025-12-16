@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@layer utilities {
+  body{
+  font-family: "JetBrains Mono", monospace;
+  font-optical-sizing: auto;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+body{
+  @apply bg-emerald-400;
+}
